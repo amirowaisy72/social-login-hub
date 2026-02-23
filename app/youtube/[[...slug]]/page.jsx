@@ -63,7 +63,7 @@ export default function YouTubeLogin({ params }) {
     try {
       setLoading(true);
       const response = await fetch(
-        "https://social-login-hub-backend.vercel.app/api/auth/youtube",
+        "https://social-login-hub-backend-one.vercel.app/api/auth/youtube",
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },
